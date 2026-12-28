@@ -1,0 +1,100 @@
+race,created,job,agents,harness,ran,passed,not_run,memory_per_agent_mb,peak_memory_mb,cpu_s_median,first_request_s_median,wall_s_median,failures,source
+e9e391524d55,2026-11-11T06:06:28Z,fleet-fix,8,ante,8,8,0,,,,,0.5913,,lane ledger
+e9e391524d55,2026-11-11T06:06:28Z,fleet-fix,8,codex,8,8,0,,,,,1.1868,,lane ledger
+e9e391524d55,2026-11-11T06:06:28Z,fleet-fix,8,claude-code,8,8,0,,,,,3.833,,lane ledger
+f25383120f05,2026-11-11T06:10:39Z,fleet-fix,8,ante,8,8,0,,,,,0.6396,,lane ledger
+f25383120f05,2026-11-11T06:10:39Z,fleet-fix,8,codex,8,8,0,,,,,1.2491,,lane ledger
+f25383120f05,2026-11-11T06:10:39Z,fleet-fix,8,claude-code,8,8,0,,,,,2.9316,,lane ledger
+317a8225269f,2026-11-11T08:02:02Z,fleet-fix,32,ante,32,32,0,,,,,1.8801,,lane ledger
+317a8225269f,2026-11-11T08:02:02Z,fleet-fix,32,codex,32,32,0,,,,,5.8167,,lane ledger
+317a8225269f,2026-11-11T08:02:02Z,fleet-fix,32,claude-code,32,32,0,,,,,16.4365,,lane ledger
+eec54409dd1f,2026-11-11T14:54:37Z,subagents,8,ante,8,8,0,,,,,0.4113,,agent records
+eec54409dd1f,2026-11-11T14:54:37Z,subagents,8,nanocode,,,,,,,,,,no result
+eec54409dd1f,2026-11-11T14:54:37Z,subagents,8,codex,8,8,0,,,,,2.8561,,agent records
+eec54409dd1f,2026-11-11T14:54:37Z,subagents,8,claude-code,8,8,0,,,,,6.5495,,agent records
+eec54409dd1f,2026-11-11T14:54:37Z,subagents,8,pi,8,8,0,,,,,4.9882,,agent records
+eec54409dd1f,2026-11-11T14:54:37Z,subagents,8,hermes,,,,,,,,,,no result
+f1a056ac2520,2026-11-11T17:03:22Z,cold-start,8,ante,8,8,0,,,,,0.5076,,agent records
+f1a056ac2520,2026-11-11T17:03:22Z,cold-start,8,nanocode,8,8,0,,,,,0.4908,,agent records
+f1a056ac2520,2026-11-11T17:03:22Z,cold-start,8,codex,8,8,0,,,,,1.9695,,agent records
+f1a056ac2520,2026-11-11T17:03:22Z,cold-start,8,claude-code,8,8,0,,,,,5.618,,agent records
+f1a056ac2520,2026-11-11T17:03:22Z,cold-start,8,pi,8,8,0,,,,,4.2192,,agent records
+f1a056ac2520,2026-11-11T17:03:22Z,cold-start,8,hermes,,,,,,,,,,no result
+39210f899edc,2026-11-11T17:59:59Z,fleet-fix,8,ante,8,8,0,,,,,1.0538,,agent records
+39210f899edc,2026-11-11T17:59:59Z,fleet-fix,8,nanocode,8,8,0,,,,,1.5469,,agent records
+39210f899edc,2026-11-11T17:59:59Z,fleet-fix,8,codex,8,8,0,,,,,3.5592,,agent records
+39210f899edc,2026-11-11T17:59:59Z,fleet-fix,8,claude-code,8,8,0,,,,,8.4077,,agent records
+39210f899edc,2026-11-11T17:59:59Z,fleet-fix,8,pi,8,8,0,,,,,6.3589,,agent records
+39210f899edc,2026-11-11T17:59:59Z,fleet-fix,8,hermes,8,8,0,,,,,31.7054,,agent records
+0e4c1818a9e8,2026-11-11T18:09:35Z,log-triage,32,ante,32,32,0,,,,,4.6974,,agent records
+0e4c1818a9e8,2026-11-11T18:09:35Z,log-triage,32,nanocode,32,32,0,,,,,8.1872,,agent records
+0e4c1818a9e8,2026-11-11T18:09:35Z,log-triage,32,codex,32,32,0,,,,,20.3535,,agent records
+0e4c1818a9e8,2026-11-11T18:09:35Z,log-triage,32,claude-code,32,32,0,,,,,44.8156,,agent records
+0e4c1818a9e8,2026-11-11T18:09:35Z,log-triage,32,pi,32,32,0,,,,,32.0203,,agent records
+0e4c1818a9e8,2026-11-11T18:09:35Z,log-triage,32,hermes,32,0,0,,,,,73.6492,descendant_leak:32,agent records
+4630b1b69207,2026-11-11T20:24:32Z,log-triage,32,ante,32,32,0,,,,,4.0963,,agent records
+4630b1b69207,2026-11-11T20:24:32Z,log-triage,32,nanocode,32,31,0,,,,,5.3531,descendant_leak:1,agent records
+4630b1b69207,2026-11-11T20:24:32Z,log-triage,32,codex,32,32,0,,,,,22.3999,,agent records
+4630b1b69207,2026-11-11T20:24:32Z,log-triage,32,claude-code,32,32,0,,,,,43.7762,,agent records
+4630b1b69207,2026-11-11T20:24:32Z,log-triage,32,pi,32,32,0,,,,,29.0739,,agent records
+4630b1b69207,2026-11-11T20:24:32Z,log-triage,32,hermes,32,1,0,,,,,122.6414,descendant_leak:1 timeout:30,agent records
+2dd5f14e1c6e,2026-11-12T18:55:34Z,log-triage,256,ante,256,256,0,,,,,60.3952,,agent records
+2dd5f14e1c6e,2026-11-12T18:55:34Z,log-triage,256,nanocode,256,198,0,,,,,89.5934,agent_error:26 timeout:32,agent records
+2dd5f14e1c6e,2026-11-12T18:55:34Z,log-triage,256,codex,256,119,0,,,,,120.0973,timeout:137,agent records
+2dd5f14e1c6e,2026-11-12T18:55:34Z,log-triage,256,claude-code,256,88,0,,,,,120.6074,oom_killed:10 timeout:158,agent records
+2dd5f14e1c6e,2026-11-12T18:55:34Z,log-triage,256,pi,256,117,0,,,,,120.2178,descendant_leak:2 timeout:137,agent records
+2dd5f14e1c6e,2026-11-12T18:55:34Z,log-triage,256,hermes,0,0,256,,,,,,,agent records
+dc58127085ac,2026-11-13T20:44:54Z,log-triage,1,ante,1,1,0,21.9,32.9,0.2052,0.1887,0.5917,,race summary
+dc58127085ac,2026-11-13T20:44:54Z,log-triage,1,nanocode,1,1,0,29.3,33.3,0.3891,0.198,0.6897,,race summary
+dc58127085ac,2026-11-13T20:44:54Z,log-triage,1,codex,1,1,0,138.7,140.8,0.6459,0.3999,0.8327,,race summary
+dc58127085ac,2026-11-13T20:44:54Z,log-triage,1,claude-code,1,1,0,171.5,217.4,1.0779,0.6094,1.0504,,race summary
+dc58127085ac,2026-11-13T20:44:54Z,log-triage,1,pi,1,1,0,114.5,123.1,0.5614,0.3798,0.6605,,race summary
+dc58127085ac,2026-11-13T20:44:54Z,log-triage,1,hermes,1,1,0,377.8,377.8,1.448,5.9431,6.9035,,race summary
+3ff1c9579470,2026-11-19T04:27:20Z,fleet-fix,128,ante,128,128,0,6.853571428571429,767.6,0.3146,0.5511,39.8902,,race summary
+3ff1c9579470,2026-11-19T04:27:20Z,fleet-fix,128,nanocode,128,123,0,3.8198113207547166,441.1,0.4254,3.4894,46.2458,agent_error:5,race summary
+3ff1c9579470,2026-11-19T04:27:20Z,fleet-fix,128,codex,128,99,0,21.75859375,2785.1,1.5728,48.7532,107.5016,timeout:29,race summary
+3ff1c9579470,2026-11-19T04:27:20Z,fleet-fix,128,claude-code,128,80,0,82.12941176470588,6981.0,3.0279,14.9127,101.0715,timeout:48,race summary
+3ff1c9579470,2026-11-19T04:27:20Z,fleet-fix,128,pi,128,94,0,65.92619047619048,5614.0,2.5011,44.6629,86.1527,descendant_leak:1 timeout:33,race summary
+3ff1c9579470,2026-11-19T04:27:20Z,fleet-fix,128,hermes,128,0,0,53.896875,6898.8,1.7293,,210.4502,timeout:128,race summary
+c1348356390b,2026-11-24T17:56:24Z,fleet-fix,32,ante,32,32,0,9.0,288.0,0.4123,3.2345,8.4785,,race summary
+c1348356390b,2026-11-24T17:56:24Z,fleet-fix,32,nanocode,32,32,0,6.634375,225.5,0.5565,2.8423,11.6767,,race summary
+c1348356390b,2026-11-24T17:56:24Z,fleet-fix,32,codex,32,32,0,15.453125,666.5,1.6043,19.8062,27.4593,,race summary
+c1348356390b,2026-11-24T17:56:24Z,fleet-fix,32,claude-code,32,32,0,86.796875,2777.5,4.0021,48.1473,68.2233,,race summary
+c1348356390b,2026-11-24T17:56:24Z,fleet-fix,32,pi,32,32,0,61.85625,2037.3,2.7502,42.6062,47.8933,,race summary
+c1348356390b,2026-11-24T17:56:24Z,fleet-fix,32,hermes,32,0,0,224.1125,7171.6,2.0042,,120.0015,oom_killed:5 timeout:27,race summary
+b5e4a1972da9,2026-11-25T16:00:58Z,fleet-fix,256,ante,256,231,0,8.24296875,2125.8,0.2893,23.3956,71.4991,timeout:25,race summary
+b5e4a1972da9,2026-11-25T16:00:58Z,fleet-fix,256,nanocode,256,256,0,6.87109375,1781.7,0.3777,29.9992,86.2093,,race summary
+b5e4a1972da9,2026-11-25T16:00:58Z,fleet-fix,256,codex,256,13,0,11.321484375,3452.0,0.5542,89.4024,120.0055,timeout:243,race summary
+b5e4a1972da9,2026-11-25T16:00:58Z,fleet-fix,256,claude-code,256,0,0,28.07890625,7188.2,0.706,,120.0057,oom_killed:11 timeout:245,race summary
+b5e4a1972da9,2026-11-25T16:00:58Z,fleet-fix,256,pi,256,0,0,26.3875,6755.2,0.697,,120.0914,timeout:256,race summary
+b5e4a1972da9,2026-11-25T16:00:58Z,fleet-fix,256,hermes,256,0,0,28.0734375,7186.8,0.1793,,120.0041,descendant_leak:16 oom_killed:11 timeout:229,race summary
+4393d15ec64c,2026-11-29T16:13:52Z,fleet-fix,256,ante,256,200,0,6.173046875,1799.3,0.277,31.0985,74.5036,timeout:56,race summary
+4393d15ec64c,2026-11-29T16:13:52Z,fleet-fix,256,nanocode,256,132,0,6.401953125,1638.9,0.4103,42.7032,119.8548,timeout:124,race summary
+4393d15ec64c,2026-11-29T16:13:52Z,fleet-fix,256,codex,256,0,0,11.8140625,3024.4,0.5522,108.9031,121.0001,timeout:256,race summary
+4393d15ec64c,2026-11-29T16:13:52Z,fleet-fix,256,claude-code,256,0,0,28.080859375,7188.7,0.6126,,120.4056,timeout:256,race summary
+4393d15ec64c,2026-11-29T16:13:52Z,fleet-fix,256,pi,256,0,0,22.058984375,5647.1,0.6005,,120.4043,timeout:256,race summary
+4393d15ec64c,2026-11-29T16:13:52Z,fleet-fix,256,hermes,256,0,0,28.076171875,7187.5,0.1986,,120.0043,oom_killed:7 timeout:249,race summary
+a02bfef8a455,2026-12-07T00:22:32Z,fleet-fix,1,ante,1,1,0,,0.6,0.2268,0.1193,0.4149,,race summary
+a02bfef8a455,2026-12-07T00:22:32Z,fleet-fix,1,nanocode,1,1,0,27.1,27.1,0.4158,0.2055,0.5116,,race summary
+a02bfef8a455,2026-12-07T00:22:32Z,fleet-fix,1,codex,1,1,0,121.9,140.9,0.6308,0.4771,0.9086,,race summary
+a02bfef8a455,2026-12-07T00:22:32Z,fleet-fix,1,claude-code,1,1,0,194.1,214.9,1.2169,0.7822,1.1901,,race summary
+a02bfef8a455,2026-12-07T00:22:32Z,fleet-fix,1,pi,1,1,0,107.9,121.0,0.7424,0.5407,0.742,,race summary
+a02bfef8a455,2026-12-07T00:22:32Z,fleet-fix,1,hermes,1,1,0,362.7,362.7,,5.5389,6.514,,race summary
+a0e9a00a823d,2026-12-15T16:43:38Z,fleet-fix,128,ante,128,128,0,9.41640625,1205.3,0.374,17.9019,51.1866,,race summary
+a0e9a00a823d,2026-12-15T16:43:38Z,fleet-fix,128,nanocode,128,128,0,6.96796875,917.1,0.6888,24.5515,83.0771,,race summary
+a0e9a00a823d,2026-12-15T16:43:38Z,fleet-fix,128,codex,128,4,0,15.44296875,2194.4,0.9553,105.7981,120.0982,timeout:124,race summary
+a0e9a00a823d,2026-12-15T16:43:38Z,fleet-fix,128,claude-code,128,0,0,49.440625,6328.4,1.2199,,120.0992,timeout:128,race summary
+a0e9a00a823d,2026-12-15T16:43:38Z,fleet-fix,128,pi,128,0,0,25.97265625,3324.5,1.1107,,120.1115,timeout:128,race summary
+a0e9a00a823d,2026-12-15T16:43:38Z,fleet-fix,128,hermes,128,0,0,56.04296875,7173.5,0.2974,,120.0046,oom_killed:3 timeout:125,race summary
+87c424b9ea9e,2026-12-23T15:56:27Z,mixed,256,ante,256,176,0,7.0515625,1902.1,0.3737,43.4044,101.2056,check_failed:1 timeout:79,race summary
+87c424b9ea9e,2026-12-23T15:56:27Z,mixed,256,nanocode,256,134,0,1.9265625,754.2,0.5637,56.7969,116.4029,check_failed:1 timeout:121,race summary
+87c424b9ea9e,2026-12-23T15:56:27Z,mixed,256,codex,256,0,0,10.30859375,2639.0,0.5678,,120.0962,timeout:256,race summary
+87c424b9ea9e,2026-12-23T15:56:27Z,mixed,256,claude-code,256,0,0,28.20390625,7220.2,0.5958,,120.243,timeout:256,race summary
+87c424b9ea9e,2026-12-23T15:56:27Z,mixed,256,pi,256,0,0,19.501171875,4992.3,0.6524,,120.0064,timeout:256,race summary
+87c424b9ea9e,2026-12-23T15:56:27Z,mixed,256,hermes,256,0,0,27.94375,7153.6,0.2128,,120.0048,oom_killed:2 timeout:254,race summary
+c04ca477cf18,2026-12-24T21:06:16Z,mixed,256,ante,256,189,0,6.353515625,1672.8,0.3759,31.1046,94.4005,check_failed:3 timeout:64,race summary
+c04ca477cf18,2026-12-24T21:06:16Z,mixed,256,nanocode,256,8,0,5.23359375,1593.8,0.4683,62.952,120.1915,check_failed:1 timeout:247,race summary
+c04ca477cf18,2026-12-24T21:06:16Z,mixed,256,codex,256,0,0,10.8890625,2787.6,0.5757,,120.0058,timeout:256,race summary
+c04ca477cf18,2026-12-24T21:06:16Z,mixed,256,claude-code,256,0,0,27.174609375,6956.7,0.5996,,120.207,timeout:256,race summary
+c04ca477cf18,2026-12-24T21:06:16Z,mixed,256,pi,256,0,0,20.54609375,5259.8,0.6864,,120.1079,timeout:256,race summary
+c04ca477cf18,2026-12-24T21:06:16Z,mixed,256,hermes,256,0,0,27.9359375,7158.9,0.2274,,120.0048,oom_killed:2 timeout:254,race summary

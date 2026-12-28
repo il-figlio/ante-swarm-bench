@@ -1,0 +1,348 @@
+run_id,started,date,matrix_id,harness,harness_version,model,effort,cells,passed,attempted,total_secs,peak_instance_rss_kb,peak_process_tree_rss_kb,cancelled,checks
+r01,,2026-09-15,,,,,,4,,,117.27,,,,FAILED (errors=9)
+r02,,2026-09-15,,,,,,4,,,45.59,,,,OK
+r03,,2026-09-15,,,,,,4,,,107.07,,,,OK
+r04,,2026-09-15,,,,,,4,,,119.14,,,,OK
+r05,22:31:34,2026-09-15,,,,,medium,2,0,2,31.86,25604,,False,NO TESTS RAN
+r06,22:32:24,2026-09-15,,,,,medium,4,4,4,33.04,25612,,False,OK
+r07,22:33:16,2026-09-15,,,,,medium,8,8,8,33.0,25608,,False,n/a
+r08,22:34:10,2026-09-15,,,,,medium,32,32,32,34.46,25648,,False,n/a
+r09,22:34:45,2026-09-15,,,,,medium,16,16,16,34.6,25664,,True,n/a
+r10,22:37:08,2026-09-15,,,,,low,2,2,2,23.74,25520,,False,n/a
+r11,22:43:32,2026-09-15,,,,,low,10,10,10,27.38,25628,,False,n/a
+r12,22:58:30,2026-09-15,,,,,low,30,29,30,32.09,25612,,False,n/a
+r13,23:00:14,2026-09-15,,,,,low,32,32,32,33.52,25620,,False,n/a
+r14,23:01:49,2026-09-15,,,,openai/gpt-5.6-terra,medium,8,8,8,25.56,25760,,True,n/a
+r15,23:02:22,2026-09-15,,,,openai/gpt-5.6-terra,medium,16,0,16,10.9,25112,,True,cancelled
+r16,23:09:15,2026-09-15,,pi,,openai/gpt-5.6-terra,medium,8,6,7,33.01,206612,,True,n/a
+r17,23:11:02,2026-09-15,,pi,,openai/gpt-5.6-terra,medium,8,8,8,38.18,184508,,False,n/a
+r18,23:11:42,2026-09-15,,pi,,openai/gpt-5.6-terra,medium,32,32,32,68.31,205244,,False,n/a
+r19,23:12:52,2026-09-15,,ante,,openai/gpt-5.6-terra,medium,32,32,32,41.7,25908,,False,n/a
+r20,23:20:02,2026-09-15,,hermes,,openai/gpt-5.6-terra,medium,8,2,8,117.26,196632,,False,n/a
+r21,23:22:02,2026-09-15,,ante,,openai/gpt-5.6-terra,medium,8,7,8,76.25,26012,,False,n/a
+r22,23:23:20,2026-09-15,,ante,,openai/gpt-5.6-terra,medium,8,0,8,20.44,25872,,True,cancelled
+r23,23:31:35,2026-09-15,,hermes,,openai/gpt-5.6-terra,medium,8,8,8,157.02,284828,,False,n/a
+r24,03:51:20,2026-09-16,,hermes,,openai/gpt-5.6-terra,medium,8,8,8,106.14,195656,,False,n/a
+r25,04:27:49,2026-09-16,,ante,,golden default,medium,4,4,4,33.01,25796,,False,n/a
+r26,04:29:24,2026-09-16,,ante,,golden default,medium,4,3,4,26.39,25848,,False,n/a
+r27,04:31:45,2026-09-16,,ante,,golden default,medium,4,4,4,31.83,25876,,False,n/a
+r28,04:33:33,2026-09-16,,ante,,golden default,medium,2,2,2,33.04,25856,,False,FAILED (errors=6)
+r29,04:35:02,2026-09-16,,ante,,golden default,medium,2,2,2,82.34,25864,,False,FAILED (errors=6)
+r30,04:38:57,2026-09-16,,ante,,golden default,medium,6,6,6,61.8,25956,,False,n/a
+r31,04:50:54,2026-09-16,,ante,,golden default,medium,20,20,20,169.63,30916,,False,n/a
+r32,04:56:55,2026-09-16,,ante,,golden default,medium,4,4,4,91.56,26504,,False,n/a
+r33,05:02:46,2026-09-16,,pi,,golden default,medium,6,6,6,78.42,202656,,False,n/a
+r34,05:05:46,2026-09-16,,hermes,,golden default,medium,6,6,6,175.73,202044,,False,n/a
+r35,05:09:48,2026-09-16,,pi,,golden default,medium,4,2,4,78.22,210872,,False,n/a
+r36,05:14:11,2026-09-16,,pi,,golden default,medium,20,10,20,121.78,219556,,False,n/a
+r37,05:17:43,2026-09-16,,pi,,golden default,medium,20,9,20,108.36,214260,,False,n/a
+r38,05:23:03,2026-09-16,,hermes,,golden default,medium,20,12,20,264.8,201092,,False,n/a
+r39,16:47:52,2026-09-17,,ante,,openai/gpt-5.6-terra,medium,10,0,10,29.27,26004,,True,cancelled
+r40,16:55:54,2026-09-17,,pi,,openai/gpt-5.6-terra,medium,10,10,10,81.85,205160,,False,n/a
+r41,20:22:18,2026-09-24,,ante,,openai/gpt-5.6-terra,medium,15,15,15,96.33,26012,,False,n/a
+r42,2026-10-14T16:51:12Z,2026-10-14,,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,1,1,1,30.79,23364,,False,per-task
+r43,2026-10-14T17:01:31Z,2026-10-14,,pi,0.85.1,openai/gpt-5.6-terra,medium,1,1,1,28.31,176468,,False,per-task
+r44,2026-10-14T17:02:12Z,2026-10-14,,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,0,1,36.51,193504,,False,per-task
+r45,2026-10-14T17:03:57Z,2026-10-14,,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,1,1,36.99,191300,,False,per-task
+r46,2026-10-14T17:05:53Z,2026-10-14,matrix-20261014-preliminary,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,32,31,32,181.06,21720,,False,per-task
+r47,2026-10-14T17:08:58Z,2026-10-14,matrix-20261014-preliminary,pi,0.85.1,openai/gpt-5.6-terra,medium,8,29,32,286.67,196532,,False,per-task
+r48,2026-10-14T17:15:13Z,2026-10-14,matrix-20261014-v2,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,32,32,32,36.33,21736,,False,per-task
+r49,2026-10-14T17:15:54Z,2026-10-14,matrix-20261014-v2,pi,0.85.1,openai/gpt-5.6-terra,medium,8,31,32,209.44,188332,,False,per-task
+r50,2026-10-14T17:19:26Z,2026-10-14,matrix-20261014-v2,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,32,32,1101.02,194568,,False,per-task
+r51,2026-10-14T17:37:51Z,2026-10-14,matrix-20261014-v2,pi,0.85.1,openai/gpt-5.6-terra,medium,1,32,32,998.26,186996,,False,per-task
+r52,2026-10-14T17:54:33Z,2026-10-14,matrix-20261014-v2,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,32,0,32,182.09,,,False,per-task
+r53,2026-10-14T17:57:37Z,2026-10-14,matrix-20261014-v2,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,8,32,32,100.63,21736,,False,per-task
+r54,2026-10-14T17:59:21Z,2026-10-14,matrix-20261014-v2,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,8,31,32,458.84,194344,,False,per-task
+r55,2026-10-14T18:07:03Z,2026-10-14,matrix-20261014-v2,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,1,30,32,1099.92,21748,,False,per-task
+r56,2026-10-14T18:25:27Z,2026-10-14,matrix-20261014-v2,pi,0.85.1,openai/gpt-5.6-terra,medium,32,31,32,180.68,200684,,False,per-task
+r57,2026-10-14T18:28:28Z,2026-10-14,diagnostic-hermes32-timeout600,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,32,32,32,277.38,193072,,False,per-task
+r58,2026-10-14T18:49:36Z,2026-10-14,ante-hermes-calibration,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,0,1,9.03,108212,,False,per-task
+r59,2026-10-14T18:50:14Z,2026-10-14,ante-hermes-calibration,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,1,1,41.52,107520,,False,per-task
+r60,2026-10-14T18:54:20Z,2026-10-14,hermes-prepared-calibration,hermes-prepared,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,1,1,25.06,193060,212576,False,per-task
+r61,2026-10-14T18:57:42Z,2026-10-14,hermes-variants-20261014-v1,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,32,32,1119.96,108236,231768,False,per-task
+r62,2026-10-14T19:16:26Z,2026-10-14,hermes-variants-20261014-v1,hermes-prepared,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,8,31,32,350.0,191928,207528,False,per-task
+r63,2026-10-14T19:22:20Z,2026-10-14,hermes-variants-20261014-v1,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,32,32,32,273.17,188180,375516,False,per-task
+r64,2026-10-14T19:26:56Z,2026-10-14,hermes-variants-20261014-v1,hermes-prepared,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,32,32,866.87,194212,209304,False,per-task
+r65,2026-10-14T19:41:27Z,2026-10-14,hermes-variants-20261014-v1,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,8,32,32,400.27,192932,380604,False,per-task
+r66,2026-10-14T19:48:11Z,2026-10-14,hermes-variants-20261014-v1,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,32,32,32,181.91,108996,230092,False,per-task
+r67,2026-10-14T19:51:17Z,2026-10-14,hermes-variants-20261014-v1,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,19,20,,194508,,True,
+r70,2026-10-15T15:49:43Z,2026-10-15,ante-pi-calibration-20261015,ante-pi,Ante-Pi tools 0.1.0 / Ante0.2.11 / Pi0.85.1,openai/gpt-5.6-terra,medium,1,1,1,15.74,21612,125688,False,per-task
+r71,2026-10-15T15:51:37Z,2026-10-15,shared-five-20261015-v1,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,1,32,32,776.39,21808,37388,False,per-task
+r72,2026-10-15T16:04:44Z,2026-10-15,shared-five-20261015-v1,pi,0.85.1,openai/gpt-5.6-terra,medium,1,32,32,742.83,190696,202900,False,per-task
+r73,2026-10-15T16:17:16Z,2026-10-15,shared-five-20261015-v1,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,32,32,844.21,193500,212520,False,per-task
+r74,2026-10-15T16:31:35Z,2026-10-15,shared-five-20261015-v1,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,32,32,901.06,107960,231764,False,per-task
+r75,2026-10-15T16:46:45Z,2026-10-15,shared-five-20261015-v1,ante-pi,Ante-Pi tools 0.1.0 / Ante0.2.11 / Pi0.85.1,openai/gpt-5.6-terra,medium,1,32,32,715.16,21588,138460,False,per-task
+r76,2026-10-15T16:58:51Z,2026-10-15,shared-five-20261015-v1,pi,0.85.1,openai/gpt-5.6-terra,medium,2,32,32,455.79,190452,191728,False,per-task
+r77,2026-10-15T17:06:37Z,2026-10-15,shared-five-20261015-v1,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,2,32,32,452.27,193936,209420,False,per-task
+r78,2026-10-15T17:14:17Z,2026-10-15,shared-five-20261015-v1,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,2,32,32,461.28,109220,232584,False,per-task
+r79,2026-10-15T17:22:08Z,2026-10-15,shared-five-20261015-v1,ante-pi,Ante-Pi tools 0.1.0 / Ante0.2.11 / Pi0.85.1,openai/gpt-5.6-terra,medium,2,32,32,356.39,83760,138336,False,per-task
+r80,2026-10-15T17:28:14Z,2026-10-15,shared-five-20261015-v1,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,2,30,32,324.29,21708,36740,False,per-task
+r81,2026-10-15T17:33:49Z,2026-10-15,diagnostic-shared-infrastructure-20261015,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,4,0,0,,,,False,No durable task results; scheduler aborted on full filesystem
+r91,2026-10-15T17:38:35Z,2026-10-15,shared-five-20261015-v1,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,4,32,32,570.41,193928,296204,False,per-task
+r92,2026-10-15T17:48:16Z,2026-10-15,shared-five-20261015-v1,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,4,32,32,311.29,109636,232300,False,per-task
+r93,2026-10-15T17:53:37Z,2026-10-15,shared-five-20261015-v1,ante-pi,Ante-Pi tools 0.1.0 / Ante0.2.11 / Pi0.85.1,openai/gpt-5.6-terra,medium,4,32,32,184.04,21720,141288,False,per-task
+r94,2026-10-15T17:56:50Z,2026-10-15,shared-five-20261015-v1,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,4,32,32,163.02,21732,37300,False,per-task
+r95,2026-10-15T17:59:42Z,2026-10-15,shared-five-20261015-v1,pi,0.85.1,openai/gpt-5.6-terra,medium,4,32,32,247.69,189152,194476,False,per-task
+r96,2026-10-15T18:03:58Z,2026-10-15,shared-five-20261015-v1,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,8,32,32,194.84,109760,296276,False,per-task
+r97,2026-10-15T18:07:20Z,2026-10-15,shared-five-20261015-v1,ante-pi,Ante-Pi tools 0.1.0 / Ante0.2.11 / Pi0.85.1,openai/gpt-5.6-terra,medium,8,32,32,102.67,21592,139656,False,per-task
+r98,2026-10-15T18:09:12Z,2026-10-15,shared-five-20261015-v1,ante,ante 0.2.11,openai/gpt-5.6-terra,medium,8,32,32,101.68,21720,37024,False,per-task
+r99,2026-10-15T18:11:03Z,2026-10-15,shared-five-20261015-v1,pi,0.85.1,openai/gpt-5.6-terra,medium,8,32,32,110.87,197104,199384,False,per-task
+r100,2026-10-15T18:13:02Z,2026-10-15,shared-five-20261015-v1,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,8,32,32,237.89,191660,314888,False,per-task
+r110,2026-10-15T19:12:35Z,2026-10-15,model-effort-pilot-0-20261015,ante,ante 0.2.11,openai/gpt-5.6-terra,low,1,4,4,73.25,21716,36260,False,per-task
+r111,2026-10-15T19:13:52Z,2026-10-15,model-effort-pilot-0-20261015,pi,0.85.1,openai/gpt-5.6-terra,low,1,4,4,66.1,180748,190496,False,per-task
+r112,2026-10-15T19:15:01Z,2026-10-15,model-effort-pilot-0-20261015,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,low,1,4,4,129.67,192700,206256,False,per-task
+r113,2026-10-15T19:17:14Z,2026-10-15,model-effort-pilot-0-20261015,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,low,1,4,4,104.64,107764,212944,False,per-task
+r114,2026-10-15T19:19:01Z,2026-10-15,model-effort-pilot-0-20261015,ante-pi,Ante-Pi tools 0.1.0 / Ante0.2.11 / Pi0.85.1,openai/gpt-5.6-terra,low,1,4,4,89.29,21608,143440,False,per-task
+r115,2026-10-15T19:20:35Z,2026-10-15,model-effort-pilot-1-20261015,pi,0.85.1,openai/gpt-5.6-terra,high,1,4,4,111.22,180004,179492,False,per-task
+r116,2026-10-15T19:22:29Z,2026-10-15,model-effort-pilot-1-20261015,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,high,1,4,4,121.03,191948,211536,False,per-task
+r117,2026-10-15T19:24:33Z,2026-10-15,model-effort-pilot-1-20261015,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,high,1,4,4,106.27,107812,228132,False,per-task
+r118,2026-10-15T19:26:22Z,2026-10-15,model-effort-pilot-1-20261015,ante-pi,Ante-Pi tools 0.1.0 / Ante0.2.11 / Pi0.85.1,openai/gpt-5.6-terra,high,1,4,4,87.93,21484,136644,False,per-task
+r119,2026-10-15T19:27:53Z,2026-10-15,model-effort-pilot-1-20261015,ante,ante 0.2.11,openai/gpt-5.6-terra,high,1,4,4,74.61,21692,23052,False,per-task
+r120,2026-10-15T19:29:11Z,2026-10-15,model-effort-pilot-2-20261015,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-6.1-sol,medium,1,4,4,96.63,193396,206852,False,per-task
+r121,2026-10-15T19:30:51Z,2026-10-15,model-effort-pilot-2-20261015,ante-hermes,Ante-Hermes 0.1.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-6.1-sol,medium,1,4,4,85.94,107300,215384,False,per-task
+r122,2026-10-15T19:32:20Z,2026-10-15,model-effort-pilot-2-20261015,ante-pi,Ante-Pi tools 0.1.0 / Ante0.2.11 / Pi0.85.1,openai/gpt-6.1-sol,medium,1,4,4,59.74,21352,125196,False,per-task
+r123,2026-10-15T19:33:22Z,2026-10-15,model-effort-pilot-2-20261015,ante,ante 0.2.11,openai/gpt-6.1-sol,medium,1,4,4,80.08,21576,23084,False,per-task
+r124,2026-10-15T19:34:46Z,2026-10-15,model-effort-pilot-2-20261015,pi,0.85.1,openai/gpt-6.1-sol,medium,1,4,4,68.26,180848,193768,False,per-task
+r130,2026-10-15T19:47:27Z,2026-10-15,hermes-lean-calibration-20261015-v1,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,1,0,1,0.59,,,False,per-task
+r131,2026-10-15T19:48:09Z,2026-10-15,hermes-lean-calibration-20261015-v2,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,1,1,1,19.62,21580,126316,False,per-task
+r132,2026-10-15T19:53:33Z,2026-10-15,hermes-lean-calibration-20261015-v2,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,0,1,24.6,189908,199784,False,per-task
+r134,2026-10-15T19:55:04Z,2026-10-15,hermes-lean-calibration-20261015-v2,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,1,1,32.6,177492,205016,False,per-task
+r135,2026-10-15T19:55:38Z,2026-10-15,hermes-lean-calibration-20261015-v2,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,1,1,30.38,107872,229172,False,per-task
+r140,2026-10-15T19:48:57Z,2026-10-15,hermes-lean-20261015-v1,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,0,8,52.44,178716,205836,False,per-task
+r141,2026-10-15T19:49:52Z,2026-10-15,hermes-lean-20261015-v1,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,8,8,217.23,107764,225444,False,per-task
+r150,2026-10-15T19:56:27Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,8,8,309.99,178560,205328,False,per-task
+r151,2026-10-15T20:01:51Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,8,8,289.71,107616,230928,False,per-task
+r152,2026-10-15T20:06:53Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,1,8,8,192.5,21696,143256,False,per-task
+r153,2026-10-15T20:10:16Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,2,8,8,133.77,179704,205812,False,per-task
+r154,2026-10-15T20:12:38Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,2,8,8,114.34,109224,226244,False,per-task
+r155,2026-10-15T20:14:42Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,2,8,8,97.49,21712,141492,False,per-task
+r156,2026-10-15T20:16:29Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,4,8,8,83.7,178704,204320,False,per-task
+r157,2026-10-15T20:18:04Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,4,8,8,73.27,107304,227688,False,per-task
+r158,2026-10-15T20:19:26Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,4,8,8,55.31,21740,141108,False,per-task
+r159,2026-10-15T20:20:30Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,8,8,8,79.83,186432,281804,False,per-task
+r160,2026-10-15T20:21:59Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,8,8,8,59.17,109588,230140,False,per-task
+r161,2026-10-15T20:23:08Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,8,8,8,45.46,21620,141896,False,per-task
+r162,2026-10-15T20:24:02Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,8,8,219.33,107952,215472,False,per-task
+r163,2026-10-15T20:27:52Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,1,8,8,182.33,21592,143876,False,per-task
+r164,2026-10-15T20:31:03Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,8,8,205.38,178620,204988,False,per-task
+r165,2026-10-15T20:34:38Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,2,8,8,124.41,107960,225332,False,per-task
+r166,2026-10-15T20:36:52Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,2,8,8,80.88,21604,137908,False,per-task
+r167,2026-10-15T20:38:22Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,2,8,8,118.37,179828,202980,False,per-task
+r168,2026-10-15T20:40:29Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,4,8,8,76.06,107472,230632,False,per-task
+r169,2026-10-15T20:41:54Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,4,8,8,54.38,21740,144220,False,per-task
+r170,2026-10-15T20:42:58Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,4,8,8,85.35,179552,282264,False,per-task
+r171,2026-10-15T20:44:32Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,8,8,8,60.25,109328,228040,False,per-task
+r172,2026-10-15T20:45:43Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,8,8,8,67.9,21700,143800,False,per-task
+r173,2026-10-15T20:47:00Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,8,8,8,111.56,192868,211972,False,per-task
+r174,2026-10-15T20:49:01Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,1,8,8,232.85,21708,145096,False,per-task
+r175,2026-10-15T20:53:03Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,1,8,8,204.68,179272,205064,False,per-task
+r176,2026-10-15T20:56:38Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,1,8,8,284.91,108088,230080,False,per-task
+r177,2026-10-15T21:01:37Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,2,8,8,106.27,21592,145060,False,per-task
+r178,2026-10-15T21:03:33Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,2,8,8,199.63,179464,205380,False,per-task
+r179,2026-10-15T21:07:06Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,2,8,8,153.51,107504,215860,False,per-task
+r180,2026-10-15T21:09:50Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,4,8,8,77.98,21724,145388,False,per-task
+r181,2026-10-15T21:11:21Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,4,8,8,117.02,185568,205080,False,per-task
+r182,2026-10-15T21:13:28Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,4,8,8,93.91,109316,295748,False,per-task
+r183,2026-10-15T21:15:12Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes-lean,Ante-Hermes lean 0.1.0 / Ante0.2.11 / Hermes7a963716b81b,openai/gpt-5.6-terra,medium,8,8,8,37.82,21716,143684,False,per-task
+r184,2026-10-15T21:15:59Z,2026-10-15,hermes-lean-20261015-v3,hermes,"Hermes Agent v0.21.3 (2026.9.14)
+Install directory: /opt/swarm/hermes
+Install method: unknown
+Python: 3.12.3
+OpenAI SDK: 2.24.0",openai/gpt-5.6-terra,medium,8,8,8,67.64,178140,200196,False,per-task
+r185,2026-10-15T21:17:16Z,2026-10-15,hermes-lean-20261015-v3,ante-hermes,Ante-Hermes 0.2.0 / Ante 0.2.11 / Hermes 7a963716b81b,openai/gpt-5.6-terra,medium,8,8,8,62.37,109488,229748,False,per-task
+r210,2026-10-30T17:25:29Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-sol,medium,1,32,32,590.65,22232,38064,False,per-task
+r211,2026-10-30T17:35:23Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-sol,medium,1,32,32,539.2,182308,187184,False,per-task
+r212,2026-10-30T17:44:24Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-sol,medium,1,32,32,1137.3,140536,453204,False,per-task
+r213,2026-10-30T18:03:26Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-sol,medium,1,32,32,512.22,22524,151012,False,per-task
+r214,2026-10-30T18:11:59Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-sol,medium,8,32,32,74.56,23092,37316,False,per-task
+r215,2026-10-30T18:13:15Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-sol,medium,8,32,32,91.33,179132,183492,False,per-task
+r216,2026-10-30T18:14:47Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-sol,medium,8,20,32,558.93,150184,686512,False,per-task
+r217,2026-10-30T18:24:09Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-sol,medium,8,32,32,71.2,22508,151072,False,per-task
+r218,2026-10-30T18:25:21Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-terra,medium,1,32,32,401.57,22224,38008,False,per-task
+r219,2026-10-30T18:32:04Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-terra,medium,1,32,32,373.89,188268,188992,False,per-task
+r220,2026-10-30T18:38:21Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-terra,medium,1,32,32,1395.63,140744,456948,False,per-task
+r221,2026-10-30T19:01:39Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-terra,medium,1,32,32,331.85,22632,150284,False,per-task
+r222,2026-10-30T19:07:12Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-terra,medium,8,32,32,51.46,22908,38136,False,per-task
+r223,2026-10-30T19:08:05Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-terra,medium,8,32,32,70.32,185468,190076,False,per-task
+r224,2026-10-30T19:09:17Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-terra,medium,8,11,32,460.7,147236,743252,False,per-task
+r225,2026-10-30T19:17:01Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-terra,medium,8,32,32,50.19,22636,151400,False,per-task
+r226,2026-10-30T19:17:52Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-sol,medium,1,32,32,515.0,182808,183560,False,per-task
+r227,2026-10-30T19:26:29Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-sol,medium,1,32,32,1016.05,140932,453960,False,per-task
+r228,2026-10-30T19:43:29Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-sol,medium,1,32,32,467.89,22632,151520,False,per-task
+r229,2026-10-30T19:51:18Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-sol,medium,1,32,32,486.74,22888,34588,False,per-task
+r230,2026-10-30T19:59:29Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-sol,medium,8,32,32,96.97,179236,192204,False,per-task
+r231,2026-10-30T20:01:09Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-sol,medium,8,0,32,500.33,147344,403360,False,per-task
+r232,2026-10-30T20:09:33Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-sol,medium,8,32,32,77.8,22660,153168,False,per-task
+r233,2026-10-30T20:10:53Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-sol,medium,8,32,32,67.55,22224,38052,False,per-task
+r234,2026-10-30T20:12:03Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-terra,medium,1,32,32,412.97,187140,191664,False,per-task
+r235,2026-10-30T20:18:58Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-terra,medium,1,32,32,952.0,140740,452184,False,per-task
+r236,2026-10-30T20:34:54Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-terra,medium,1,32,32,319.9,22532,151188,False,per-task
+r237,2026-10-30T20:40:15Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-terra,medium,1,32,32,375.51,22184,37784,False,per-task
+r238,2026-10-30T20:46:33Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-terra,medium,8,32,32,70.54,189844,188316,False,per-task
+r239,2026-10-30T20:47:48Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-terra,medium,8,0,32,450.24,150064,402560,False,per-task
+r240,2026-10-30T20:55:23Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-terra,medium,8,32,32,56.48,94520,153144,False,per-task
+r241,2026-10-30T20:56:21Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-terra,medium,8,32,32,57.0,22228,38208,False,per-task
+r242,2026-10-30T20:57:23Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-sol,medium,1,32,32,1401.61,141056,454452,False,per-task
+r243,2026-10-30T21:20:52Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-sol,medium,1,32,32,462.5,22564,149244,False,per-task
+r244,2026-10-30T21:28:37Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-sol,medium,1,32,32,468.67,22960,37908,False,per-task
+r245,2026-10-30T21:36:27Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-sol,medium,1,32,32,459.7,183960,184064,False,per-task
+r246,2026-10-30T21:44:10Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-sol,medium,8,0,32,470.78,150416,403516,False,per-task
+r247,2026-10-30T21:52:08Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-sol,medium,8,32,32,67.74,22516,155100,False,per-task
+r248,2026-10-30T21:53:17Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-sol,medium,8,32,32,65.22,22752,37748,False,per-task
+r249,2026-10-30T21:54:24Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-sol,medium,8,32,32,80.24,182936,189764,False,per-task
+r250,2026-10-30T21:55:47Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-terra,medium,1,32,32,1088.49,140988,452316,False,per-task
+r251,2026-10-30T22:13:59Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-terra,medium,1,32,32,309.83,22516,150276,False,per-task
+r252,2026-10-30T22:19:12Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-terra,medium,1,32,32,372.18,22168,37936,False,per-task
+r253,2026-10-30T22:25:26Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-terra,medium,1,32,32,367.92,186920,191780,False,per-task
+r254,2026-10-30T22:31:36Z,2026-11-02,shared-v2-20261030,hermes,Hermes Agent vunknown (2026.9.24) · release v0.22.5 (bf0203a),openai/gpt-6.1-terra,medium,8,16,32,453.93,150040,462188,False,per-task
+r255,2026-10-30T22:39:14Z,2026-11-02,shared-v2-20261030,ante-pi,Ante-Pi tools 0.1.0 / ante 0.3.0 / Pi 1.4.0,openai/gpt-6.1-terra,medium,8,32,32,46.96,22512,149532,False,per-task
+r256,2026-10-30T22:40:04Z,2026-11-02,shared-v2-20261030,ante,ante 0.3.0,openai/gpt-6.1-terra,medium,8,32,32,49.65,22944,38092,False,per-task
+r257,2026-10-30T22:40:56Z,2026-11-02,shared-v2-20261030,pi,1.4.0,openai/gpt-6.1-terra,medium,8,32,32,68.95,185036,181528,False,per-task
+r292,2026-10-31T03:53:37Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-sol,medium,1,32,32,407.43,142452,228724,False,per-task
+r293,2026-10-31T04:00:25Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-sol,medium,8,32,32,58.93,143168,228776,False,per-task
+r294,2026-10-31T04:01:26Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-terra,medium,1,32,32,297.41,142560,229132,False,per-task
+r295,2026-10-31T04:06:25Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-terra,medium,8,32,32,41.08,142620,230172,False,per-task
+r296,2026-10-31T04:07:07Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-sol,medium,1,32,32,412.26,142176,228476,False,per-task
+r297,2026-10-31T04:14:01Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-sol,medium,8,32,32,56.35,142912,228968,False,per-task
+r298,2026-10-31T04:14:58Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-terra,medium,1,32,32,338.55,143084,230500,False,per-task
+r299,2026-10-31T04:20:38Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-terra,medium,8,32,32,43.12,142804,229216,False,per-task
+r300,2026-10-31T04:21:23Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-sol,medium,1,32,32,390.83,142616,228260,False,per-task
+r301,2026-10-31T04:27:56Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-sol,medium,8,32,32,56.53,142644,230500,False,per-task
+r302,2026-10-31T04:28:54Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-terra,medium,1,32,32,262.94,142444,230316,False,per-task
+r303,2026-10-31T04:33:18Z,2026-11-02,shared-v3-codex-20261031,codex,codex-cli 0.165.0,openai/gpt-6.1-terra,medium,8,32,32,38.9,143004,228780,False,per-task
