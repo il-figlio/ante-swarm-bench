@@ -26,6 +26,7 @@ python3 results/report.py     # rebuilds the CSV files and the report
 - Almost every race ran once. Repeats differ a lot: see the two 256-agent `fleet-fix` races and the two 128-agent ones.
 - Costs of a harness where fewer than half the agents passed can't be compared with the rest.
 - Six races from 11 and 12 November have no summary. Their passes and times are worked out from the agent records, so memory and CPU are blank. The `source` column in `races.csv` says which rows these are.
+- Memory columns ending in `_mb` are MiB (1,048,576 bytes), as the bench recorded them, and `_kb` are KiB. The report converts them to decimal MB and GB, so its figures are about 5% higher.
 - Gaps in the hub numbering are runs that haven't been published.
 
 ## Raw bundles kept elsewhere
