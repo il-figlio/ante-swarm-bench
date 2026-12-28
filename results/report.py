@@ -68,7 +68,9 @@ def table(columns, rows) -> str:
     return f.getvalue()
 
 
-def mb(v):
+def mb(mib):
+    """The bench records MiB under names ending in _mb. The report shows decimal MB and GB."""
+    v = None if mib is None else mib * 2 ** 20 / 1e6
     return "–" if v is None else f"{v / 1000:.1f} GB" if v >= 1000 else f"{v:.0f} MB" if v >= 10 else f"{v:.1f} MB"
 
 
@@ -147,7 +149,7 @@ def cohort_html(runs):
         for n in (1, 8):
             g = groups[model, h, n]
             p, a = sum(r["passed"] for r in g), sum(r["attempted"] for r in g)
-            body += f'{bar(p / a, f"{p}<small>/{a}</small>", h == "ante")}<td>{secs(statistics.median(r["total_secs"] for r in g))}</td><td>{mb(statistics.median(r["peak_process_tree_rss_kb"] for r in g) / 1000)}</td>'
+            body += f'{bar(p / a, f"{p}<small>/{a}</small>", h == "ante")}<td>{secs(statistics.median(r["total_secs"] for r in g))}</td><td>{mb(statistics.median(r["peak_process_tree_rss_kb"] for r in g) / 1024)}</td>'
         body += "</tr>"
     return f'<table class=grid>{th(["Harness", "Passed, 1 at a time", "Time for 32", "Peak memory, one agent", "Passed, 8 at a time", "Time for 32", "Peak memory, one agent"])}<tbody>{body}</tbody></table>'
 
