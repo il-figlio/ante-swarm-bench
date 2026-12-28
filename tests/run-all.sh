@@ -26,6 +26,9 @@ if [[ -n "$shard" && "$test_mode" != profile ]]; then
   exit 2
 fi
 if [[ "$shard" != maze-play ]]; then
+  echo "== results: tables and report match the captured runs"
+  python3 "$ROOT/results/report.py" --check
+
   echo "== bench: protocol relay and adapters"
   (cd "$ROOT" && run_tests discover -s tests/bench -p 'test_*.py')
 

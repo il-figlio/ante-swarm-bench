@@ -1,0 +1,116 @@
+{
+ "e9e391524d55": {
+  "ante": {
+   "started": "2026-11-11T06:06:43Z",
+   "finished": "2026-11-11T06:06:44Z",
+   "harness_version": "ante 0.3.0",
+   "verify": "verified",
+   "passes": 8,
+   "attempts": 8,
+   "max_running": 8,
+   "wall_s_median": 0.5913,
+   "peak_rss_mb_median": 79.8242,
+   "cpu_s_per_success": 0.0951
+  },
+  "codex": {
+   "started": "2026-11-11T06:06:45Z",
+   "finished": "2026-11-11T06:06:50Z",
+   "harness_version": "codex-cli 0.165.0",
+   "verify": "verified",
+   "passes": 8,
+   "attempts": 8,
+   "max_running": 8,
+   "wall_s_median": 1.1868,
+   "peak_rss_mb_median": 140.9004,
+   "cpu_s_per_success": 0.242
+  },
+  "claude-code": {
+   "started": "2026-11-11T06:06:28Z",
+   "finished": "2026-11-11T06:06:43Z",
+   "harness_version": "2.1.312 (Claude Code)",
+   "verify": "verified",
+   "passes": 8,
+   "attempts": 8,
+   "max_running": 8,
+   "wall_s_median": 3.833,
+   "peak_rss_mb_median": 185.0332,
+   "cpu_s_per_success": 0.9306
+  }
+ },
+ "f25383120f05": {
+  "ante": {
+   "started": "2026-11-11T06:10:39Z",
+   "finished": "2026-11-11T06:10:40Z",
+   "harness_version": "ante 0.3.0",
+   "verify": "verified",
+   "passes": 8,
+   "attempts": 8,
+   "max_running": 8,
+   "wall_s_median": 0.6396,
+   "peak_rss_mb_median": 79.8242,
+   "cpu_s_per_success": 0.1045
+  },
+  "codex": {
+   "started": "2026-11-11T06:10:55Z",
+   "finished": "2026-11-11T06:10:57Z",
+   "harness_version": "codex-cli 0.165.0",
+   "verify": "verified",
+   "passes": 8,
+   "attempts": 8,
+   "max_running": 8,
+   "wall_s_median": 1.2491,
+   "peak_rss_mb_median": 141.2637,
+   "cpu_s_per_success": 0.246
+  },
+  "claude-code": {
+   "started": "2026-11-11T06:10:41Z",
+   "finished": "2026-11-11T06:10:55Z",
+   "harness_version": "2.1.312 (Claude Code)",
+   "verify": "verified",
+   "passes": 8,
+   "attempts": 8,
+   "max_running": 8,
+   "wall_s_median": 2.9316,
+   "peak_rss_mb_median": 190.6934,
+   "cpu_s_per_success": 0.6989
+  }
+ },
+ "317a8225269f": {
+  "ante": {
+   "started": "2026-11-11T08:02:02Z",
+   "finished": "2026-11-11T08:02:14Z",
+   "harness_version": "ante 0.3.0",
+   "verify": "verified",
+   "passes": 32,
+   "attempts": 32,
+   "max_running": 32,
+   "wall_s_median": 1.8801,
+   "peak_rss_mb_median": 79.8242,
+   "cpu_s_per_success": 0.0986
+  },
+  "codex": {
+   "started": "2026-11-11T08:02:44Z",
+   "finished": "2026-11-11T08:02:57Z",
+   "harness_version": "codex-cli 0.165.0",
+   "verify": "verified",
+   "passes": 32,
+   "attempts": 32,
+   "max_running": 32,
+   "wall_s_median": 5.8167,
+   "peak_rss_mb_median": 140.957,
+   "cpu_s_per_success": 0.2958
+  },
+  "claude-code": {
+   "started": "2026-11-11T08:02:14Z",
+   "finished": "2026-11-11T08:02:43Z",
+   "harness_version": "2.1.312 (Claude Code)",
+   "verify": "verified",
+   "passes": 32,
+   "attempts": 32,
+   "max_running": 32,
+   "wall_s_median": 16.4365,
+   "peak_rss_mb_median": 183.3105,
+   "cpu_s_per_success": 1.0014
+  }
+ }
+}
