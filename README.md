@@ -42,7 +42,7 @@ No model calls, no credentials. Swap in `examples/smoke.toml` or `examples/densi
 
 <p align="center"><img src="docs/media/maze-race-swarm-x16.gif" width="720" alt="Maze game: a person against 16 simulated agents sharing one map."></p>
 
-Every published run: [report](https://swarms.exe.xyz/report.html) · [data](results/README.md)
+Every recorded run: [report](https://swarms.exe.xyz/report.html) · [data](results/README.md)
 
 More runs and receipts: [bench](https://antigma.exe.xyz/swarm/bench/) · [race](https://swarms.exe.xyz/).
 
@@ -52,7 +52,7 @@ More runs and receipts: [bench](https://antigma.exe.xyz/swarm/bench/) · [race](
 swarm/   harness, lanes, race front, replay page, games      swarm/README.md
 bench/   live-task protocol, adapters, replay studies         bench/README.md
 hub/     run receipts API and console                         hub/README.md
-results/ every published run, tables and report             results/README.md
+results/ every recorded run, tables and report             results/README.md
 site/    live launch page
 docs/    methodology, integrity
 ```

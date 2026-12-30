@@ -17,13 +17,13 @@ HERE = Path(__file__).resolve().parent
 NAMES = {"ante": "Ante", "nanocode": "nanocode", "codex": "Codex CLI", "claude-code": "Claude Code", "pi": "Pi", "hermes": "Hermes",
          "ante-pi": "Ante-Pi", "ante-hermes": "Ante-Hermes", "ante-hermes-lean": "Ante-Hermes, lean", "hermes-prepared": "Hermes, prepared"}
 ORDER = ["ante", "nanocode", "codex", "claude-code", "pi", "hermes"]
-JOBS = {"fleet-fix": "Fix a CLI", "log-triage": "Triage logs", "mixed": "Four jobs mixed", "cold-start": "Cold start", "subagents": "Subagents"}
+JOBS = {"fleet-fix": "Fix a CLI", "log-triage": "Triage logs", "mixed": "Four jobs mixed", "cold-start": "Cold start", "subagents": "Subagents", "config-migrate": "Migrate configs"}
 WHY = {"timeout": "hit the time limit", "oom_killed": "killed, out of memory", "check_failed": "failed the check", "agent_error": "stopped on an error",
-       "descendant_leak": "left a process running"}
+       "descendant_leak": "left a process running", "admission_timeout": "never got a turn", "infra": "not run, runner error"}
 RACE_COLUMNS = ["race", "created", "job", "agents", "harness", "ran", "passed", "not_run", "memory_per_agent_mb", "peak_memory_mb", "cpu_s_median",
                 "first_request_s_median", "wall_s_median", "failures", "source"]
 HUB_COLUMNS = ["run_id", "started", "date", "matrix_id", "harness", "harness_version", "model", "effort", "cells", "passed", "attempted", "total_secs",
-               "peak_instance_rss_kb", "peak_process_tree_rss_kb", "cancelled", "checks"]
+               "peak_instance_rss_kb", "peak_process_tree_rss_kb", "cancelled", "refused", "checks"]
 
 
 def load(path):
@@ -141,10 +141,10 @@ def density_html(d):
 def cohort_html(runs):
     groups = {}
     for r in runs:
-        if r["matrix_id"] in ("shared-v2-20261030", "shared-v3-codex-20261031"):
+        if r["matrix_id"] in ("shared-v2-20261030", "shared-v3-codex-20261031", "shared-v3-claude-20261031") and not r["refused"]:
             groups.setdefault((r["model"].split("/")[-1], r["harness"], r["cells"]), []).append(r)
     body = ""
-    for model, h in sorted({k[:2] for k in groups}, key=lambda k: (k[0], ["ante", "ante-pi", "pi", "hermes", "codex"].index(k[1]))):
+    for model, h in sorted({k[:2] for k in groups}, key=lambda k: (k[0], ["ante", "ante-pi", "pi", "hermes", "codex", "claude-code"].index(k[1]))):
         body += f"<tr><th scope=row>{NAMES[h]}<small>{escape(model)}</small></th>"
         for n in (1, 8):
             g = groups[model, h, n]
@@ -163,10 +163,35 @@ def ledger_html(runs):
         # early runs recorded a clock time or nothing as their start, so use their date
         dates = sorted((r["started"] if "-" in (r["started"] or "") else r["date"])[:10] for r in g)
         p, a = sum(r["passed"] or 0 for r in g), sum(r["attempted"] or 0 for r in g)
-        blank = sum(r["attempted"] is None for r in g)
-        body += (f'<tr><th scope=row>{escape(name)}</th><td class=l>{day(dates[0])}{"" if dates[0] == dates[-1] else " to " + day(dates[-1])}</td><td>{len(g)}</td><td>{p} of {a}{f"<small>{blank} runs kept no count</small>" if blank else ""}</td>'
+        blank, refused = sum(r["attempted"] is None for r in g), sum(r["refused"] for r in g)
+        note = "".join(f"<small>{t}</small>" for t in (f"{blank} runs kept no count" if blank else "", f"{refused} runs refused by the gateway (402)" if refused else "") if t)
+        body += (f'<tr><th scope=row>{escape(name)}</th><td class=l>{day(dates[0])}{"" if dates[0] == dates[-1] else " to " + day(dates[-1])}</td><td>{len(g)}</td><td>{p} of {a}{note}</td>'
                  f'<td class=l>{escape(", ".join(sorted({NAMES.get(r["harness"], r["harness"]) for r in g if r["harness"]}))) or "–"}</td></tr>')
     return f'<table>{th(["Group", "When", "Runs", "Passed", "Harnesses"])}<tbody>{body}</tbody></table>'
+
+
+def single_html(docs):
+    body, small = "", 0
+    for d in sorted(docs, key=lambda d: (d["created"], d["id"])):
+        g = d["summary"]["groups"][0]
+        if d["size"] < 32:
+            small += 1
+            continue
+        body += (f'<tr><th scope=row>{NAMES[d["harness"]]}<small>{escape(JOBS.get(d["preset"], d["preset"]))}, {day(d["created"])}</small></th>{bar(g["passes"] / g["attempts"], f"""{g["passes"]}<small>/{g["attempts"]}</small>""", d["harness"] == "ante")}'
+                 f'<td>{g["max_running"]}</td><td>{secs(g["wall_s_median"])}</td><td>{secs(g["batch_wall_s_total"])}</td></tr>')
+    return small, f'<table class=grid>{th(["Harness", "Passed", "Most alive at once", "Time per agent", "Time for all"])}<tbody>{body}</tbody></table>'
+
+
+def capacity_html(docs):
+    body = ""
+    for d in sorted(docs, key=lambda d: d["host"]["started_at"]):
+        for g in sorted(d["summary"]["groups"], key=lambda g: g["level"]):
+            if g["level"] < 128 and len(d["summary"]["groups"]) > 2:
+                continue
+            why = ", ".join(f"{n} {WHY.get(k, k)}" for k, n in sorted(g["failures"].items(), key=lambda kv: -kv[1]))
+            body += (f'<tr><th scope=row>{escape(d["id"])}<small>{NAMES[g["harness"]]}, {day(d["host"]["started_at"])}</small></th><td>{g["level"]}</td><td>{g["max_running"]}</td>'
+                     f'<td>{g["passes"]} of {g["attempts"]}</td><td class=l>{why or "–"}</td></tr>')
+    return f'<table>{th(["Test", "Asked for", "Most alive at once", "Passed", "What went wrong"])}<tbody>{body}</tbody></table>'
 
 
 CSS = """:root{--ink:#1b1a18;--dim:#645c53;--line:#d5cdc2;--paper:#f6f4f1;--orange:#ea5518;--tan:#c6bcaf}*{box-sizing:border-box}
@@ -181,23 +206,26 @@ th small{display:block;font-weight:400;color:var(--dim)}td small{color:var(--dim
 table{font-size:9.5px}th,td{padding:4px 5px}thead th,.fine{font-size:9px}.grid{min-width:0}.b b{font-size:11px}.b small{font-size:9px}.race,tr{break-inside:avoid}.scroll{overflow:visible}.screen{display:none}}"""
 
 
-def page(rows, runs, density):
+def page(rows, runs, density, single, capacity):
     races = {r["race"] for r in rows}
     agents = sum((r.get("ran") or 0) + (r.get("not_run") or 0) for r in rows)
     first, last = min(r["created"] for r in rows), max(r["created"] for r in rows)
     fix = [r for r in rows if r["agents"] == 256 and r["job"] == "fleet-fix"]
+    small, single_table = single_html(single)
+    refused = sum(r["refused"] for r in runs)
     span = {h: sorted(r["passed"] for r in fix if r["harness"] == h) for h in ("ante", "nanocode")}
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Swarm results report</title><style>{CSS}</style></head><body><main>
 <p class="screen"><a href="https://swarms.exe.xyz/">Replay these races</a></p>
 <h1>Swarm results report</h1>
-<p class="lead">Every published run from the swarm bench: {len(races)} races with {agents:,} agent attempts from {day(first)} to {day(last)}, one density ramp, and {len(runs)} runs from the bench hub, most of them with real models.</p>
-<p>The races and the density ramp use a scripted model. They show what each harness costs to run and how many fit on a small machine. They say nothing about how well a harness codes.</p>
+<p class="lead">Every recorded run from the swarm bench: {len(races)} races with {agents:,} agent attempts from {day(first)} to {day(last)}, {len(single)} runs of one harness at a time, {len(capacity)} capacity tests, one density ramp, and {len(runs)} runs from the bench hub, most of them with real models.</p>
+<p>Everything except the hub runs uses a scripted model. Those runs show what each harness costs to run and how many fit on a small machine. They say nothing about how well a harness codes.</p>
 
 <h2>How many agents passed</h2>
-<p>Each harness gets its own machine with 2 vCPU and 8 GB and starts all its agents at once. An agent passes if it exits cleanly in time, changes only the files it may, and passes tests it never saw.</p>
+<p>Each harness gets its own machine with 2 vCPU and 8 GB. An agent passes if it exits cleanly in time, changes only the files it may, and passes tests it never saw.</p>
 <div class="scroll">{races_html(rows)}</div>
-<p>Repeats differ a lot. In the {len(span["ante"])} races with 256 agents fixing a CLI, Ante passed {span["ante"][0]} and {span["ante"][-1]}, and nanocode passed {span["nanocode"][0]} and {span["nanocode"][-1]}. Read each race as one observation, not a ranking.</p>
+<p>From 24 November, every agent starts at once. Before that, the runner could hold launches back when memory ran short. In the 128-agent race on 19 November Claude Code never had more than 85 alive, while on 15 December all 128 started together. Those two races are different tests, not repeats.</p>
+<p>Repeats of the same test also differ. In the {len(span["ante"])} races with 256 agents fixing a CLI, Ante passed {span["ante"][0]} and {span["ante"][-1]}, and nanocode passed {span["nanocode"][0]} and {span["nanocode"][-1]}. Read each race as one observation, not a ranking.</p>
 <p class="fine">“Not run” means the runner could not start the agents, which is not the harness failing. “No result” means nothing was recorded for that lane. The three races on 11 November with only three harnesses ran on one shared machine, one harness after another.</p>
 
 <h2>What each race cost</h2>
@@ -209,13 +237,21 @@ def page(rows, runs, density):
 <p>Agents alive at once as the number asked for doubles, on 2 vCPU and 8 GB, 31 October 2026. Each session lasts about 32 seconds. The large number is how many were alive together. A ramp stops when fewer than 95% pass.</p>
 <div class="scroll">{density_html(density)}</div>
 
+<p>These earlier tests asked for up to 1,024 agents on the same kind of machine and queued launches when it was full, so fewer were alive than asked for. Several were used to tune that queue. The longer ramps leave out steps below 128 agents.</p>
+<div class="scroll">{capacity_html(capacity)}</div>
+
+<h2>One harness at a time</h2>
+<p>Before the races, single harnesses ran one after another on one shared machine, 4 to 11 November. Launches were held back when memory ran short, so don’t compare these with the later races, where all agents start at once.</p>
+<div class="scroll">{single_table}</div>
+<p class="fine">Another {small} runs had 8 agents or fewer, and every agent passed. Nine of the {len(single)} runs are the lanes of the three earliest races.</p>
+
 <h2>Runs with real models</h2>
-<p>Four small Python tasks, eight times each, 32 attempts per run and three runs per box. Peak memory counts one agent and every process it started.</p>
+<p>Four small Python tasks, eight times each, 32 attempts per run. Peak memory counts one agent and every process it started.</p>
 <div class="scroll">{cohort_html(runs)}</div>
-<p class="fine">30 and 31 October 2026, GPT-6.1 at medium effort. Times and memory are the median of three runs. Codex CLI ran later as its own group with its own tools, so compare it with care.</p>
+<p class="fine">30 October to 2 November 2026, medium effort. Times and memory are medians. GPT-6.1 has three runs per box; Claude Sonnet 5.5 has two or three, because the model gateway refused requests in {refused} of its runs with HTTP 402, payment required. Those runs are left out of this table and don’t count against any harness. GPT and Claude used different routes, so don’t compare times between them. Codex CLI ran as its own group with its own tools.</p>
 
 <h2>All {len(runs)} hub runs</h2>
-<p>Everything published, including calibration, cancelled runs and early tests that kept less detail.</p>
+<p>Everything recorded, including calibration, cancelled runs and early tests that kept less detail.</p>
 <div class="scroll">{ledger_html(runs)}</div>
 
 <h2>Where this comes from</h2>
@@ -230,7 +266,12 @@ def main():
     rows = [r for f in sorted((HERE / "races").glob("*.json.gz")) for r in lane_rows(load(f), recovered)]
     rows.sort(key=lambda r: (r["created"], ORDER.index(r["harness"])))
     runs = load(HERE / "hub" / "runs.json")["runs"]
-    out = {"races.csv": table(RACE_COLUMNS, rows), "hub/runs.csv": table(HUB_COLUMNS, runs), "report.html": page(rows, runs, load(HERE / "studies" / "density-results.json"))}
+    runs += [r for r in load(HERE / "hub" / "added.json")["runs"] if r["run_id"] not in {x["run_id"] for x in runs}]
+    for r in runs:  # a run the gateway refused to pay for says nothing about the harness
+        results = load(HERE / "hub" / "receipts" / f"{r['run_id']}.json.gz")["receipts"].get("results") or []
+        r["refused"] = any(a.get("status") == 402 for x in results for a in x.get("request_audit") or [])
+    single, capacity = ([load(f) for f in sorted((HERE / d).glob("*.json.gz"))] for d in ("single", "capacity"))
+    out = {"races.csv": table(RACE_COLUMNS, rows), "hub/runs.csv": table(HUB_COLUMNS, runs), "report.html": page(rows, runs, load(HERE / "studies" / "density-results.json"), single, capacity)}
     stale = [n for n, text in out.items() if not (HERE / n).exists() or (HERE / n).read_text() != text]
     if "--check" in sys.argv:
         sys.exit(f"out of date, run results/report.py: {', '.join(stale)}" if stale else 0)

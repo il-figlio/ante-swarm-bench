@@ -1,14 +1,17 @@
 # Results
 
-Every published swarm run, with each agent's own record. [report.html](report.html) is the readable version, also at [swarms.exe.xyz/report.html](https://swarms.exe.xyz/report.html). Print it to get a PDF.
+Every recorded swarm run, with each agent's own record. [report.html](report.html) is the readable version, also at [swarms.exe.xyz/report.html](https://swarms.exe.xyz/report.html). Print it to get a PDF.
 
 | Path | What it holds |
 |---|---|
 | `races.csv` | One row per harness per race: passes, memory, CPU, times and failures |
 | `races/<id>.json.gz` | The whole race: summary, statistics, replay events and every agent's record |
 | `races/recovered.json` | Results for the three earliest races, copied from the lane's ledger because the public record had none |
-| `hub/runs.csv`, `hub/runs.json` | One entry per bench hub run |
-| `hub/receipts/<id>.json.gz` | The full public receipt and samples for that run |
+| `single/<id>.json.gz` | 40 runs of one harness at a time, 4 to 11 November, including the nine lanes of the three earliest races |
+| `capacity/<name>.json.gz` | 13 tests of how many agents one machine holds, 30 and 31 October |
+| `hub/runs.csv` | One row per bench hub run, with `refused` marking runs the model gateway cut off |
+| `hub/runs.json`, `hub/added.json` | The index from the public hub, and the 53 runs added on 28 December that the hub doesn't list |
+| `hub/receipts/<id>.json.gz` | The full receipt and samples for that run |
 | `studies/` | Published data for the density ramp, the Q4 cohort, the lean, runtime and tool replays, and the outside multi-user suite |
 
 ## Update it
@@ -20,14 +23,18 @@ python3 results/report.py     # rebuilds the CSV files and the report
 
 `capture.py` reads public endpoints only and never starts a run. It shortens home folder paths to `~` and stops if it finds anything that looks like a key, an email address or a private network address. The same data always gives the same files, so a diff shows only what changed. CI runs `report.py --check`.
 
+`single/`, `capacity/` and `hub/added.json` were added once, by hand. The lane and capacity runs went through the allow-list in `swarm/src/swarm/export.py`, and the hub runs through the same filter as its public pages. Two smoke tests of the network audit tool are not included.
+
 ## Before you quote a number
 
 - Races and the density ramp use a scripted model. They measure what a harness costs to run, not how well it codes.
-- Almost every race ran once. Repeats differ a lot: see the two 256-agent `fleet-fix` races and the two 128-agent ones.
+- From 24 November, every agent in a race starts at once. Before that, launches could wait when memory ran short. The two 128-agent `fleet-fix` races (19 November and 15 December) are therefore different tests. Don't compare `single/` with later races either.
+- Almost every race ran once, and repeats differ a lot: see the two 256-agent `fleet-fix` races.
+- In 15 Claude Sonnet 5.5 hub runs the model gateway refused requests with HTTP 402. Their low scores say nothing about the harness, so the report leaves them out of the comparison.
 - Costs of a harness where fewer than half the agents passed can't be compared with the rest.
 - Six races from 11 and 12 November have no summary. Their passes and times are worked out from the agent records, so memory and CPU are blank. The `source` column in `races.csv` says which rows these are.
 - Memory columns ending in `_mb` are MiB (1,048,576 bytes), as the bench recorded them, and `_kb` are KiB. The report converts them to decimal MB and GB, so its figures are about 5% higher.
-- Gaps in the hub numbering are runs that haven't been published.
+- Gaps in the hub numbering have no saved record.
 
 ## Raw bundles kept elsewhere
 
